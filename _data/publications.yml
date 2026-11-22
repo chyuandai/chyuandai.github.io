@@ -6,7 +6,8 @@ main:
     pdf: https://arxiv.org/pdf/2611.06414
     code: https://github.com/mbzuai-nlp/LExMem
     # page: https://class-il.mpi-inf.mpg.de/mnemonics/
-    bibtex: ./assets/bib/lexmem.txt
+    # poster: ./assets/files/xxx_poster.pdf
+    # slide: ./assets/files/xxx_slide.pdf
     # notes: Oral Presentation
     image: ./assets/img/lexmem.png
 
@@ -17,7 +18,8 @@ main:
     pdf: https://aclanthology.org/2026.findings-emnlp.1215.pdf
     code: https://github.com/MindIntLab-HFUT/DyCAC
     # page: https://class-il.mpi-inf.mpg.de/mnemonics/
-    bibtex: ./assets/bib/dycac.txt
+    # poster: ./assets/files/xxx_poster.pdf
+    # slide: ./assets/files/xxx_slide.pdf
     # notes: Oral Presentation
     image: ./assets/img/dycac.png
 
@@ -27,7 +29,8 @@ main:
     conference: ACL 2026 Main
     pdf: https://aclanthology.org/2026.acl-long.1769.pdf
     code: https://github.com/MindIntLab-HFUT/CEDAR
-    bibtex: ./assets/bib/tears_or_cheers.txt
+    # poster: ./assets/files/xxx_poster.pdf
+    slide: ./assets/files/ACL_2026_main-4706.pdf
     image: ./assets/img/tears_or_cheers.png
     notes: SAC Highlight🏆
 
@@ -38,7 +41,8 @@ main:
     pdf: https://aclanthology.org/2026.acl-long.1141.pdf
     code: https://github.com/MindIntLab-HFUT/Psyche-R1
     # page: https://class-il.mpi-inf.mpg.de/mnemonics/
-    bibtex: ./assets/bib/psyche_r1.txt
+    poster: ./assets/files/ACL_2026_main-2770.pdf
+    # slide: ./assets/files/xxx_slide.pdf
     # notes: Oral Presentation
     image: ./assets/img/psyche_r1.png
 
